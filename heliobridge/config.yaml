@@ -5,6 +5,7 @@ description: Local TLS/MQTT bridge for a Growatt NEXA 2000 with Home Assistant M
 url: "https://github.com/braumandl/heliobridge-haos"
 arch:
   - amd64
+  - aarch64
 startup: application
 init: false
 services:
